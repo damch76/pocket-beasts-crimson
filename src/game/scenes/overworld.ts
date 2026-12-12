@@ -166,6 +166,7 @@ export class OverworldScene implements Scene {
   }
 
   private flagGateMessage(flag: string): string {
+    if (flag === 'got_starter') return 'See Prof. Alder in the lab. Choose a partner first.'
     if (flag === 'legendary_done') return 'The ferry only sails for the champion of the Crimson Summit.'
     if (flag === 'storm_ready') return 'The storm gate is sealed. Find the three storm shards.'
     return 'That way is not open yet.'
@@ -195,6 +196,9 @@ export class OverworldScene implements Scene {
   }
 
   private startWildBattle() {
+    // A save that was made beyond Willow before the starter gate existed can
+    // have no party at all. Do not drop a battle on a trainer with no beasts.
+    if (this.player.party.length === 0) return
     const table = this.map.encounters?.table ?? []
     if (table.length === 0) return
     // The daily sighting can appear on its map before the ordinary roll. It

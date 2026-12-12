@@ -58,7 +58,8 @@
         "to": "route1",
         "tx": 10,
         "ty": 26,
-        "dir": "up"
+        "dir": "up",
+        "flag": "got_starter"
       },
       {
         "x": 11,
@@ -66,7 +67,8 @@
         "to": "route1",
         "tx": 11,
         "ty": 26,
-        "dir": "up"
+        "dir": "up",
+        "flag": "got_starter"
       }
     ],
     "npcs": [

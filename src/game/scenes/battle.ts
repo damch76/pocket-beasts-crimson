@@ -63,6 +63,7 @@ export class BattleScene implements Scene {
   private enemies: Monster[] = []
   private enemyIndex = 0
   private enemy: Monster
+  /** Undefined only when the party is empty; begin() then ends the battle. */
   private active: Monster
   private phase = 'intro'
   private menuIndex = 0
@@ -204,16 +205,22 @@ export class BattleScene implements Scene {
     this.time += dt
     this.shakeP = Math.max(0, this.shakeP - dt)
     this.shakeE = Math.max(0, this.shakeE - dt)
-    const speed = 6
-    this.displayHpP += (this.active.hp - this.displayHpP) * Math.min(1, dt * speed)
-    this.displayHpE += (this.enemy.hp - this.displayHpE) * Math.min(1, dt * speed)
-    if (Math.abs(this.displayHpP - this.active.hp) < 0.5) this.displayHpP = this.active.hp
+    if (this.active) {
+      const speed = 6
+      this.displayHpP += (this.active.hp - this.displayHpP) * Math.min(1, dt * speed)
+      if (Math.abs(this.displayHpP - this.active.hp) < 0.5) this.displayHpP = this.active.hp
+    }
+    this.displayHpE += (this.enemy.hp - this.displayHpE) * Math.min(1, dt * 6)
     if (Math.abs(this.displayHpE - this.enemy.hp) < 0.5) this.displayHpE = this.enemy.hp
 
     if (this.lines.length > 0) {
       this.tickLines(dt)
       return
     }
+
+    // No lead beast: begin() is about to show its message and end the battle,
+    // and none of the input phases can be reached without one.
+    if (!this.active) return
 
     switch (this.phase) {
       case 'main':
@@ -983,7 +990,9 @@ export class BattleScene implements Scene {
     const shakeEnemy = motion && this.shakeE > 0 ? Math.sin(this.time * 70) * 3 : 0
     const shakePlayer = motion && this.shakeP > 0 ? Math.sin(this.time * 70) * 3 : 0
     drawMonster(ctx, this.enemy.species, 96 + shakeEnemy, 12, 2, false, false, this.enemy.variant)
-    drawMonster(ctx, this.active.species, 28 + shakePlayer, 44, 2, true, false, this.active.variant)
+    if (this.active) {
+      drawMonster(ctx, this.active.species, 28 + shakePlayer, 44, 2, true, false, this.active.variant)
+    }
 
     // enemy box
     panel(ctx, 2, 4, 76, 24)
@@ -993,15 +1002,17 @@ export class BattleScene implements Scene {
     if (this.enemy.status) text(ctx, statusLabel(this.enemy.status), 71, 17, COLORS.red, 5, 'right')
 
     // player box
-    panel(ctx, 84, 54, 74, 36)
-    text(ctx, nameOf(this.active), 89, 57, COLORS.ink, 7)
-    text(ctx, `Lv${this.active.level}`, 153, 57, COLORS.inkSoft, 6, 'right')
-    hpBar(ctx, 89, 67, 62, this.displayHpP / this.active.maxHp, 3)
-    text(ctx, `${Math.max(0, Math.round(this.displayHpP))}/${this.active.maxHp}`, 153, 73, COLORS.ink, 6, 'right')
-    if (this.active.status) text(ctx, statusLabel(this.active.status), 89, 73, COLORS.red, 6)
-    const lvlFloor = this.active.level * this.active.level * this.active.level
-    const nextFloor = (this.active.level + 1) * (this.active.level + 1) * (this.active.level + 1)
-    xpBar(ctx, 89, 83, 62, (this.active.xp - lvlFloor) / Math.max(1, nextFloor - lvlFloor))
+    if (this.active) {
+      panel(ctx, 84, 54, 74, 36)
+      text(ctx, nameOf(this.active), 89, 57, COLORS.ink, 7)
+      text(ctx, `Lv${this.active.level}`, 153, 57, COLORS.inkSoft, 6, 'right')
+      hpBar(ctx, 89, 67, 62, this.displayHpP / this.active.maxHp, 3)
+      text(ctx, `${Math.max(0, Math.round(this.displayHpP))}/${this.active.maxHp}`, 153, 73, COLORS.ink, 6, 'right')
+      if (this.active.status) text(ctx, statusLabel(this.active.status), 89, 73, COLORS.red, 6)
+      const lvlFloor = this.active.level * this.active.level * this.active.level
+      const nextFloor = (this.active.level + 1) * (this.active.level + 1) * (this.active.level + 1)
+      xpBar(ctx, 89, 83, 62, (this.active.xp - lvlFloor) / Math.max(1, nextFloor - lvlFloor))
+    }
 
     // textbox
     panel(ctx, 2, 96, 156, 46)
@@ -1038,6 +1049,8 @@ export class BattleScene implements Scene {
   }
 
   private renderMenu(ctx: CanvasRenderingContext2D) {
+    // Nothing to ask when the party is empty; begin() ends the battle instead.
+    if (!this.active) return
     const promptY = 103
     if (this.phase === 'move') {
       text(ctx, 'Choose a move.', 9, promptY, COLORS.ink, 7)
