@@ -2,6 +2,12 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Roles
+
+Claude Code is the overseer and architect: it designs the change, writes the spec, delegates the implementation to opencode, then reviews the diff and runs the checks itself before reporting done.
+
+If you are an opencode agent working from such a spec, implement it yourself and do not delegate.
+
 ## Project
 
 A Game Boy Color-style creature-collecting RPG for the browser (Vite, TypeScript, React shell, canvas). All creatures, moves, maps, art and music are original and generated from code. Do not add Nintendo or other third-party assets.

@@ -17,6 +17,7 @@ import fixtureV3 from './fixtures/save-v3.json'
 import fixtureV4 from './fixtures/save-v4.json'
 import fixtureV5 from './fixtures/save-v5.json'
 import fixtureV6 from './fixtures/save-v6.json'
+import fixtureV7 from './fixtures/save-v7.json'
 import { MemoryStorage } from './helpers/storage'
 
 beforeEach(() => {
@@ -101,6 +102,19 @@ describe('save migration', () => {
     expect(state?.player.dailyClaimed).toBe('')
     expect(state?.player.dailyStreak).toBe(0)
     expect(state?.player.variantsCaught).toEqual([])
+  })
+
+  it('loads a v7 save without losing any field', () => {
+    const state = migrateSave(fixtureV7)
+    expect(state).not.toBeNull()
+    expect(state?.version).toBe(SAVE_VERSION)
+    expect(state?.player).toMatchObject(fixtureV7.player)
+    expect(state?.player.party[1].variant).toBe('shadow')
+    expect(state?.player.box[0].variant).toBe('crimson')
+    expect(state?.player.dailyClaimed).toBe('2026-12-11')
+    expect(state?.player.dailyStreak).toBe(6)
+    expect(state?.player.variantsCaught).toEqual(['aurelion:shadow', 'emberling:crimson'])
+    expect(state?.player.flags.storm_done).toBe(true)
   })
 
   it('normalises the v7 variant, daily and rare-catch fields', () => {

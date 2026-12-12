@@ -1,0 +1,181 @@
+{
+  "version": 7,
+  "player": {
+    "name": "Rin",
+    "map": "spire",
+    "x": 5,
+    "y": 7,
+    "dir": "up",
+    "money": 6120,
+    "badges": 3,
+    "party": [
+      {
+        "species": "pyravane",
+        "level": 38,
+        "xp": 54872,
+        "hp": 128,
+        "maxHp": 128,
+        "atk": 92,
+        "def": 86,
+        "spAtk": 122,
+        "spDef": 98,
+        "spd": 110,
+        "moves": [
+          {
+            "id": "crimson_gale",
+            "pp": 5,
+            "maxPp": 5
+          },
+          {
+            "id": "flamethrower",
+            "pp": 15,
+            "maxPp": 15
+          }
+        ],
+        "status": null,
+        "statusTurns": 0,
+        "heldItem": "charcoal"
+      },
+      {
+        "species": "aurelion",
+        "nickname": "Stormcrown",
+        "variant": "shadow",
+        "level": 44,
+        "xp": 85184,
+        "hp": 131,
+        "maxHp": 131,
+        "atk": 78,
+        "def": 71,
+        "spAtk": 103,
+        "spDef": 82,
+        "spd": 100,
+        "moves": [
+          {
+            "id": "roost",
+            "pp": 10,
+            "maxPp": 10
+          },
+          {
+            "id": "thunder",
+            "pp": 10,
+            "maxPp": 10
+          },
+          {
+            "id": "brave_bird",
+            "pp": 15,
+            "maxPp": 15
+          },
+          {
+            "id": "storm_crown",
+            "pp": 5,
+            "maxPp": 5
+          }
+        ],
+        "status": null,
+        "statusTurns": 0,
+        "heldItem": "magnet"
+      }
+    ],
+    "box": [
+      {
+        "species": "emberling",
+        "variant": "crimson",
+        "level": 12,
+        "xp": 1728,
+        "hp": 31,
+        "maxHp": 31,
+        "atk": 17,
+        "def": 15,
+        "spAtk": 19,
+        "spDef": 15,
+        "spd": 20,
+        "moves": [
+          {
+            "id": "growl",
+            "pp": 40,
+            "maxPp": 40
+          },
+          {
+            "id": "ember",
+            "pp": 25,
+            "maxPp": 25
+          },
+          {
+            "id": "quick_attack",
+            "pp": 30,
+            "maxPp": 30
+          },
+          {
+            "id": "mud_slap",
+            "pp": 20,
+            "maxPp": 20
+          }
+        ],
+        "status": null,
+        "statusTurns": 0
+      }
+    ],
+    "bag": {
+      "potion": 4,
+      "superpotion": 2,
+      "crimsonball": 3,
+      "apexball": 2
+    },
+    "heldItems": {
+      "charcoal": 1,
+      "magnet": 1,
+      "leftovers": 2
+    },
+    "seen": [
+      "pyravane",
+      "emberling",
+      "cindermaw",
+      "aurelion"
+    ],
+    "caught": [
+      "pyravane",
+      "emberling",
+      "aurelion"
+    ],
+    "journalClaimed": [
+      "field_notes",
+      "deep_ledger"
+    ],
+    "requestsDone": [
+      "first_catch",
+      "summit_proof"
+    ],
+    "achievements": [
+      "first_partner",
+      "rival_first",
+      "shrine_champion",
+      "storm_crowned"
+    ],
+    "flags": {
+      "started": true,
+      "got_starter": true,
+      "badge1": true,
+      "badge2": true,
+      "badge3": true,
+      "beat_rival_final": true,
+      "legendary_done": true,
+      "ending_seen": true,
+      "storm_shard_1": true,
+      "storm_shard_2": true,
+      "storm_shard_3": true,
+      "storm_ready": true,
+      "storm_done": true
+    },
+    "starter": "emberling",
+    "playtime": 812.25,
+    "bp": 47,
+    "frontierStreak": 6,
+    "frontierBest": 11,
+    "dailyClaimed": "2026-12-11",
+    "dailyStreak": 6,
+    "variantsCaught": [
+      "aurelion:shadow",
+      "emberling:crimson"
+    ]
+  }
+}
