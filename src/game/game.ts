@@ -168,6 +168,11 @@ export class Game {
 
   private render() {
     const ctx = this.ctx
+    // The backing store is 160*n x 144*n device pixels (set by GameCanvas), so
+    // scale logical coordinates up every frame. Writing canvas.width resets the
+    // context state, which is why this cannot be done once in the constructor.
+    const scale = this.canvas.width / SCREEN_W
+    ctx.setTransform(scale, 0, 0, scale, 0, 0)
     ctx.imageSmoothingEnabled = false
     ctx.fillStyle = '#0a080e'
     ctx.fillRect(0, 0, SCREEN_W, SCREEN_H)

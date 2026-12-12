@@ -1,5 +1,7 @@
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react'
 import { Game } from '../game/game'
+import { SCREEN_H, SCREEN_W } from '../game/constants'
+import { screenScale, type ScreenScale } from './screenScale'
 
 interface Props {
   onReady: (game: Game) => void
@@ -8,7 +10,11 @@ interface Props {
 export function GameCanvas({ onReady }: Props) {
   const canvasRef = useRef<HTMLCanvasElement>(null)
   const frameRef = useRef<HTMLDivElement>(null)
-  const [scale, setScale] = useState(3)
+  // 3x is the old CSS size, so the first paint keeps its proportions until the
+  // frame has been measured.
+  const [screen, setScreen] = useState<ScreenScale>(() =>
+    screenScale({ width: SCREEN_W * 3, height: SCREEN_H * 3, dpr: 1, narrow: false }),
+  )
 
   useEffect(() => {
     const canvas = canvasRef.current
@@ -27,14 +33,15 @@ export function GameCanvas({ onReady }: Props) {
     const compute = () => {
       const rect = frame.getBoundingClientRect()
       // On phones the frame hugs the canvas, so only its width is meaningful.
-      // Fill that width instead of leaving wide black borders around a 2x screen.
-      if (narrow.matches) {
-        const fit = Math.max(160, rect.width - 4) / 160
-        setScale(Math.max(1, Math.floor(fit * 100) / 100))
-      } else {
-        const next = Math.max(1, Math.floor(Math.min(rect.width / 160, rect.height / 144)))
-        setScale(next)
-      }
+      // The rect includes the frame's own 2px borders, so take those off.
+      setScreen(
+        screenScale({
+          width: rect.width - 4,
+          height: rect.height - 4,
+          dpr: window.devicePixelRatio || 1,
+          narrow: narrow.matches,
+        }),
+      )
     }
     compute()
     const ro = new ResizeObserver(compute)
@@ -52,10 +59,10 @@ export function GameCanvas({ onReady }: Props) {
     <div className="screen-frame" ref={frameRef}>
       <canvas
         ref={canvasRef}
-        width={160}
-        height={144}
+        width={screen.backingWidth}
+        height={screen.backingHeight}
         className="screen"
-        style={{ width: 160 * scale, height: 144 * scale }}
+        style={{ width: screen.cssWidth, height: screen.cssHeight }}
       />
       <div className="screen-glare" aria-hidden />
     </div>
