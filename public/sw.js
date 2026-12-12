@@ -4,7 +4,7 @@
  * Navigation is network-first (players get a new build when online) and falls
  * back to the cached shell offline. Hashed Vite assets are cache-first.
  */
-const VERSION = '1.0.0'
+const VERSION = '1.1.0'
 const CACHE = `pocket-beasts-crimson-${VERSION}`
 const SHELL = [
   './',
