@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "player": {
+    "name": "Rin",
+    "map": "route1",
+    "x": 10,
+    "y": 5,
+    "dir": "down",
+    "money": 1200,
+    "badges": 0,
+    "party": [
+      {
+        "species": "aquapup",
+        "level": 8,
+        "xp": 512,
+        "hp": 30,
+        "maxHp": 30,
+        "atk": 12,
+        "def": 14,
+        "spd": 10,
+        "moves": [
+          { "id": "tackle", "pp": 35, "maxPp": 35 },
+          { "id": "tail_whip", "pp": 30, "maxPp": 30 },
+          { "id": "bubble", "pp": 30, "maxPp": 30 }
+        ],
+        "status": null,
+        "statusTurns": 0
+      }
+    ],
+    "bag": { "potion": 3, "ball": 2, "fullheal": 1 },
+    "flags": { "started": true, "got_starter": true },
+    "starter": "aquapup",
+    "playtime": 88.25
+  }
+}

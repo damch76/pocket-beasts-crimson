@@ -1,0 +1,82 @@
+{
+  "version": 5,
+  "player": {
+    "name": "Rin",
+    "map": "frontier",
+    "x": 10,
+    "y": 15,
+    "dir": "up",
+    "money": 5400,
+    "badges": 3,
+    "party": [
+      {
+        "species": "pyravane",
+        "level": 38,
+        "xp": 54872,
+        "hp": 128,
+        "maxHp": 128,
+        "atk": 92,
+        "def": 86,
+        "spAtk": 122,
+        "spDef": 98,
+        "spd": 110,
+        "moves": [
+          {
+            "id": "crimson_gale",
+            "pp": 5,
+            "maxPp": 5
+          },
+          {
+            "id": "flamethrower",
+            "pp": 15,
+            "maxPp": 15
+          }
+        ],
+        "status": null,
+        "statusTurns": 0,
+        "heldItem": "charcoal"
+      }
+    ],
+    "box": [],
+    "bag": {
+      "potion": 3,
+      "crimsonball": 2,
+      "apexball": 1
+    },
+    "heldItems": {
+      "charcoal": 1,
+      "leftovers": 2,
+      "magnet": 1
+    },
+    "seen": [
+      "pyravane",
+      "emberling",
+      "cindermaw"
+    ],
+    "caught": [
+      "pyravane",
+      "emberling"
+    ],
+    "flags": {
+      "started": true,
+      "got_starter": true,
+      "badge1": true,
+      "badge2": true,
+      "badge3": true,
+      "beat_rival_final": true,
+      "legendary_done": true,
+      "ending_seen": true
+    },
+    "starter": "emberling",
+    "playtime": 640.5,
+    "bp": 27,
+    "frontierStreak": 4,
+    "frontierBest": 9,
+    "journalClaimed": [
+      "field_notes"
+    ],
+    "requestsDone": [
+      "first_catch"
+    ]
+  }
+}

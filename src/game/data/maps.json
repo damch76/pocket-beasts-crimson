@@ -1,0 +1,2019 @@
+[
+  {
+    "id": "willow",
+    "name": "Willow Town",
+    "music": "town",
+    "rows": [
+      "##########pp##########",
+      "##########pp##########",
+      "##########pp##########",
+      "..RRRRR...pp..RRRRR...",
+      "..RRRRR...pp..RRRRR...",
+      "..=====...pp..=====...",
+      "..==D==...pp..==D==...",
+      "#.....B......s.......#",
+      "#....................#",
+      "#...pppppppppppppp...#",
+      "#.........pp.........#",
+      "#.RRRRR...pp..RRRRR..#",
+      "#.RRRRR...pp..RRRRR..#",
+      "#.=====...pp..=====..#",
+      "#.==D==...pp..==D==..#",
+      "#.........pp.........#",
+      "#.........pp.........#",
+      "######################"
+    ],
+    "warps": [
+      {
+        "x": 4,
+        "y": 6,
+        "to": "house",
+        "tx": 4,
+        "ty": 5
+      },
+      {
+        "x": 16,
+        "y": 6,
+        "to": "lab",
+        "tx": 5,
+        "ty": 6
+      },
+      {
+        "x": 4,
+        "y": 14,
+        "to": "center",
+        "tx": 5,
+        "ty": 5
+      },
+      {
+        "x": 16,
+        "y": 14,
+        "to": "shop",
+        "tx": 5,
+        "ty": 5
+      },
+      {
+        "x": 10,
+        "y": 0,
+        "to": "route1",
+        "tx": 10,
+        "ty": 26,
+        "dir": "up"
+      },
+      {
+        "x": 11,
+        "y": 0,
+        "to": "route1",
+        "tx": 11,
+        "ty": 26,
+        "dir": "up"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "kid",
+        "x": 7,
+        "y": 8,
+        "dir": "down",
+        "look": "kid",
+        "name": "Boy",
+        "script": "kid"
+      },
+      {
+        "id": "woman1",
+        "x": 19,
+        "y": 9,
+        "dir": "left",
+        "look": "woman",
+        "name": "Woman",
+        "script": "woman_willow"
+      },
+      {
+        "id": "daily_scout",
+        "x": 8,
+        "y": 8,
+        "dir": "down",
+        "look": "scout",
+        "name": "Daily Scout",
+        "script": "daily_scout"
+      }
+    ],
+    "triggers": [
+      {
+        "x": 13,
+        "y": 7,
+        "script": "sign_willow"
+      },
+      {
+        "x": 6,
+        "y": 7,
+        "script": "request_board"
+      }
+    ]
+  },
+  {
+    "id": "route1",
+    "name": "Route 1",
+    "music": "route",
+    "rows": [
+      "##########pp##########",
+      "##########pp##########",
+      "#.........pp.........#",
+      "#..,,,,...pp...,,,,..#",
+      "#..,,,,...pp...,,,,..#",
+      "#.........pp.........#",
+      "#...###...pp...###...#",
+      "#...###...pp...###...#",
+      "#.........pp.........#",
+      "#..,,,,,,,pp,,,,,,,..#",
+      "#..,,,,,,,pp,,,,,,,..#",
+      "#.........pp.........#",
+      "#.....~~~~pp~~~~.....#",
+      "#.....~~~~pp~~~~.....#",
+      "#.........pp.........#",
+      "#..###....pp....###..#",
+      "#..###....pp....###..#",
+      "#.........pp.........#",
+      "#..,,,,...pp...,,,,..#",
+      "#..,,,,...pp...,,,,..#",
+      "#.........pp.........#",
+      "#.........pp.........#",
+      "#.....f...pp...f.....#",
+      "#.........pp.........#",
+      "#.........pp.........#",
+      "#.........pp.........#",
+      "#.........pp.........#",
+      "##########pp##########"
+    ],
+    "warps": [
+      {
+        "x": 10,
+        "y": 27,
+        "to": "willow",
+        "tx": 10,
+        "ty": 1,
+        "dir": "down"
+      },
+      {
+        "x": 11,
+        "y": 27,
+        "to": "willow",
+        "tx": 11,
+        "ty": 1,
+        "dir": "down"
+      },
+      {
+        "x": 10,
+        "y": 0,
+        "to": "ember",
+        "tx": 10,
+        "ty": 16,
+        "dir": "up"
+      },
+      {
+        "x": 11,
+        "y": 0,
+        "to": "ember",
+        "tx": 11,
+        "ty": 16,
+        "dir": "up"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "mira",
+        "x": 13,
+        "y": 8,
+        "dir": "left",
+        "look": "scout",
+        "name": "Mira",
+        "script": "scout_mira"
+      },
+      {
+        "id": "brom",
+        "x": 7,
+        "y": 20,
+        "dir": "right",
+        "look": "hiker",
+        "name": "Brom",
+        "script": "hiker_brom"
+      },
+      {
+        "id": "keeper_sable",
+        "x": 13,
+        "y": 22,
+        "dir": "left",
+        "look": "scout",
+        "name": "Sable",
+        "script": "shard_keeper_1"
+      }
+    ],
+    "encounters": {
+      "rate": 0.13,
+      "table": [
+        {
+          "species": "rattletail",
+          "min": 3,
+          "max": 5
+        },
+        {
+          "species": "wingpip",
+          "min": 3,
+          "max": 5
+        },
+        {
+          "species": "vinecrawler",
+          "min": 3,
+          "max": 5
+        },
+        {
+          "species": "poofume",
+          "min": 4,
+          "max": 6
+        },
+        {
+          "species": "sparkmouse",
+          "min": 4,
+          "max": 6
+        },
+        {
+          "species": "pebblit",
+          "min": 4,
+          "max": 6
+        },
+        {
+          "species": "aquafin",
+          "min": 4,
+          "max": 6
+        },
+        {
+          "species": "plumedart",
+          "min": 4,
+          "max": 6
+        }
+      ]
+    }
+  },
+  {
+    "id": "ember",
+    "name": "Ember City",
+    "music": "town",
+    "rows": [
+      "######################",
+      "##########pp##########",
+      "#.........pp.........#",
+      "#RRRRRRR..pp..RRRRR..#",
+      "#RRRRRRR..pp..RRRRR..#",
+      "#=======..pp..=====..#",
+      "#===D===..pp..==D==..#",
+      "#.........pp.........#",
+      "#.........pp.........p",
+      "#..ffff...pp...ffff..p",
+      "#..ffff...pp...ffff..#",
+      "#.RRRRR...pp..RRRRR..#",
+      "#.RRRRR...pp..RRRRR..#",
+      "#.=====...pp..=====..#",
+      "#.==D==...pp..==D==..#",
+      "#.........pp.........#",
+      "#.........pp.........#",
+      "##########pp##########"
+    ],
+    "warps": [
+      {
+        "x": 4,
+        "y": 6,
+        "to": "gym",
+        "tx": 5,
+        "ty": 11
+      },
+      {
+        "x": 16,
+        "y": 6,
+        "to": "center2",
+        "tx": 5,
+        "ty": 5
+      },
+      {
+        "x": 16,
+        "y": 14,
+        "to": "shop2",
+        "tx": 5,
+        "ty": 5
+      },
+      {
+        "x": 10,
+        "y": 17,
+        "to": "route1",
+        "tx": 10,
+        "ty": 1,
+        "dir": "down"
+      },
+      {
+        "x": 11,
+        "y": 17,
+        "to": "route1",
+        "tx": 11,
+        "ty": 1,
+        "dir": "down"
+      },
+      {
+        "x": 21,
+        "y": 8,
+        "to": "route2",
+        "tx": 1,
+        "ty": 8,
+        "dir": "right",
+        "badge": 1
+      },
+      {
+        "x": 21,
+        "y": 9,
+        "to": "route2",
+        "tx": 1,
+        "ty": 9,
+        "dir": "right",
+        "badge": 1
+      }
+    ],
+    "npcs": [
+      {
+        "id": "guide",
+        "x": 6,
+        "y": 8,
+        "dir": "down",
+        "look": "man",
+        "name": "Guide",
+        "script": "gym_guide"
+      },
+      {
+        "id": "woman2",
+        "x": 19,
+        "y": 10,
+        "dir": "left",
+        "look": "woman",
+        "name": "Woman",
+        "script": "woman_ember"
+      },
+      {
+        "id": "guard2",
+        "x": 20,
+        "y": 7,
+        "dir": "down",
+        "look": "man",
+        "name": "Guard",
+        "script": "gate_guard"
+      }
+    ],
+    "triggers": [
+      {
+        "x": 2,
+        "y": 7,
+        "script": "sign_ember"
+      }
+    ]
+  },
+  {
+    "id": "house",
+    "name": "Your House",
+    "music": "town",
+    "indoor": true,
+    "rows": [
+      "wwwwwwwwww",
+      "w________w",
+      "w________w",
+      "w__cc____w",
+      "w________w",
+      "w________w",
+      "wwwwDwwwww",
+      "wwwwwwwwww"
+    ],
+    "warps": [
+      {
+        "x": 4,
+        "y": 6,
+        "to": "willow",
+        "tx": 4,
+        "ty": 7,
+        "dir": "down"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "mom",
+        "x": 5,
+        "y": 2,
+        "dir": "down",
+        "look": "woman",
+        "name": "Mom",
+        "script": "mom"
+      }
+    ]
+  },
+  {
+    "id": "lab",
+    "name": "Willow Lab",
+    "music": "town",
+    "indoor": true,
+    "rows": [
+      "wwwwwwwwwwww",
+      "w__________w",
+      "w_cc____cc_w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "wwwwwDwwwwww",
+      "wwwwwwwwwwww"
+    ],
+    "warps": [
+      {
+        "x": 5,
+        "y": 7,
+        "to": "willow",
+        "tx": 16,
+        "ty": 7,
+        "dir": "down"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "prof",
+        "x": 6,
+        "y": 3,
+        "dir": "down",
+        "look": "prof",
+        "name": "Prof. Alder",
+        "script": "prof"
+      },
+      {
+        "id": "rival",
+        "x": 9,
+        "y": 3,
+        "dir": "left",
+        "look": "rival",
+        "name": "Kai",
+        "script": "rival"
+      }
+    ]
+  },
+  {
+    "id": "center",
+    "name": "Beast Center",
+    "music": "town",
+    "indoor": true,
+    "rows": [
+      "wwwwwwwwwwww",
+      "w__________w",
+      "w____cc____w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "wwwwwDwwwwww",
+      "wwwwwwwwwwww"
+    ],
+    "warps": [
+      {
+        "x": 5,
+        "y": 6,
+        "to": "willow",
+        "tx": 4,
+        "ty": 15,
+        "dir": "down"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "nurse",
+        "x": 5,
+        "y": 1,
+        "dir": "down",
+        "look": "nurse",
+        "name": "Nurse",
+        "script": "nurse"
+      }
+    ],
+    "triggers": [
+      {
+        "x": 5,
+        "y": 2,
+        "script": "nurse"
+      }
+    ]
+  },
+  {
+    "id": "shop",
+    "name": "Beast Mart",
+    "music": "town",
+    "indoor": true,
+    "rows": [
+      "wwwwwwwwwwww",
+      "w__________w",
+      "w____cc____w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "wwwwwDwwwwww",
+      "wwwwwwwwwwww"
+    ],
+    "warps": [
+      {
+        "x": 5,
+        "y": 6,
+        "to": "willow",
+        "tx": 16,
+        "ty": 15,
+        "dir": "down"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "clerk",
+        "x": 5,
+        "y": 1,
+        "dir": "down",
+        "look": "clerk",
+        "name": "Clerk",
+        "script": "shop"
+      }
+    ],
+    "triggers": [
+      {
+        "x": 5,
+        "y": 2,
+        "script": "shop"
+      }
+    ]
+  },
+  {
+    "id": "center2",
+    "name": "Beast Center",
+    "music": "town",
+    "indoor": true,
+    "rows": [
+      "wwwwwwwwwwww",
+      "w__________w",
+      "w____cc____w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "wwwwwDwwwwww",
+      "wwwwwwwwwwww"
+    ],
+    "warps": [
+      {
+        "x": 5,
+        "y": 6,
+        "to": "ember",
+        "tx": 16,
+        "ty": 7,
+        "dir": "down"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "nurse2",
+        "x": 5,
+        "y": 1,
+        "dir": "down",
+        "look": "nurse",
+        "name": "Nurse",
+        "script": "nurse"
+      }
+    ],
+    "triggers": [
+      {
+        "x": 5,
+        "y": 2,
+        "script": "nurse"
+      }
+    ]
+  },
+  {
+    "id": "shop2",
+    "name": "Beast Mart",
+    "music": "town",
+    "indoor": true,
+    "rows": [
+      "wwwwwwwwwwww",
+      "w__________w",
+      "w____cc____w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "wwwwwDwwwwww",
+      "wwwwwwwwwwww"
+    ],
+    "warps": [
+      {
+        "x": 5,
+        "y": 6,
+        "to": "ember",
+        "tx": 16,
+        "ty": 15,
+        "dir": "down"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "clerk2",
+        "x": 5,
+        "y": 1,
+        "dir": "down",
+        "look": "clerk",
+        "name": "Clerk",
+        "script": "shop"
+      }
+    ],
+    "triggers": [
+      {
+        "x": 5,
+        "y": 2,
+        "script": "shop"
+      }
+    ]
+  },
+  {
+    "id": "gym",
+    "name": "Ember Gym",
+    "music": "gym",
+    "indoor": true,
+    "rows": [
+      "wwwwwwwwwwww",
+      "w__________w",
+      "w__b____b__w",
+      "w__________w",
+      "w__________w",
+      "w____b_____w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "wwwwwDwwwwww",
+      "wwwwwwwwwwww"
+    ],
+    "warps": [
+      {
+        "x": 5,
+        "y": 12,
+        "to": "ember",
+        "tx": 4,
+        "ty": 7,
+        "dir": "down"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "flint",
+        "x": 6,
+        "y": 9,
+        "dir": "down",
+        "look": "leader",
+        "name": "Flint",
+        "script": "leader"
+      }
+    ]
+  },
+  {
+    "id": "route2",
+    "name": "Route 2",
+    "music": "route",
+    "rows": [
+      "##########pp##########",
+      "##########pp##########",
+      "#..,,,,...pp...,,,,..#",
+      "#..,,,,...pp...,,,,..#",
+      "#.........pp.........#",
+      "#...###...pp...###...#",
+      "#...###...pp...###...#",
+      "#.........pp.........#",
+      "p.........pp.........#",
+      "p.........pp.........#",
+      "#..,,,,,,,pp,,,,,,,..#",
+      "#..,,,,,,,pp,,,,,,,..#",
+      "#.........pp.........#",
+      "#.....~~~~pp~~~~.....#",
+      "#.....~~~~pp~~~~.....#",
+      "#.........pp.........#",
+      "#..###....pp....###..#",
+      "#..###....pp....###..#",
+      "#.........pp.........#",
+      "#..,,,,...pp...f,,,..#",
+      "#..,,,,...pp...f,,,..#",
+      "#.........pp.........#",
+      "#..,,,....pp....,,,..#",
+      "#..,,,....pp....,,,..#",
+      "#.........pp.........#",
+      "#..#####..pp..#####..#",
+      "#..#####..pp..#####..#",
+      "#.........pp.........#",
+      "#.........pp.........#",
+      "######################"
+    ],
+    "warps": [
+      {
+        "x": 0,
+        "y": 8,
+        "to": "ember",
+        "tx": 20,
+        "ty": 8,
+        "dir": "left"
+      },
+      {
+        "x": 0,
+        "y": 9,
+        "to": "ember",
+        "tx": 20,
+        "ty": 9,
+        "dir": "left"
+      },
+      {
+        "x": 10,
+        "y": 0,
+        "to": "tidehollow",
+        "tx": 10,
+        "ty": 16,
+        "dir": "up"
+      },
+      {
+        "x": 11,
+        "y": 0,
+        "to": "tidehollow",
+        "tx": 11,
+        "ty": 16,
+        "dir": "up"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "nessa",
+        "x": 14,
+        "y": 10,
+        "dir": "left",
+        "look": "scout",
+        "name": "Nessa",
+        "script": "scout_nessa"
+      },
+      {
+        "id": "corvin",
+        "x": 7,
+        "y": 17,
+        "dir": "right",
+        "look": "hiker",
+        "name": "Corvin",
+        "script": "hiker_corvin"
+      },
+      {
+        "id": "sailor_route2",
+        "x": 16,
+        "y": 22,
+        "dir": "left",
+        "look": "sailor",
+        "name": "Sailor",
+        "script": "sailor_route2"
+      },
+      {
+        "id": "keeper_galen",
+        "x": 13,
+        "y": 22,
+        "dir": "left",
+        "look": "hiker",
+        "name": "Galen",
+        "script": "shard_keeper_2"
+      }
+    ],
+    "triggers": [
+      {
+        "x": 9,
+        "y": 12,
+        "script": "sign_route2"
+      }
+    ],
+    "encounters": {
+      "rate": 0.14,
+      "table": [
+        {
+          "species": "rattletail",
+          "min": 8,
+          "max": 11
+        },
+        {
+          "species": "wingpip",
+          "min": 8,
+          "max": 11
+        },
+        {
+          "species": "sparkmouse",
+          "min": 9,
+          "max": 12
+        },
+        {
+          "species": "zaplet",
+          "min": 8,
+          "max": 12
+        },
+        {
+          "species": "vinecrawler",
+          "min": 9,
+          "max": 12
+        },
+        {
+          "species": "poofume",
+          "min": 9,
+          "max": 12
+        },
+        {
+          "species": "pebblit",
+          "min": 10,
+          "max": 12
+        },
+        {
+          "species": "aquafin",
+          "min": 10,
+          "max": 12
+        },
+        {
+          "species": "plumedart",
+          "min": 10,
+          "max": 12
+        },
+        {
+          "species": "gnawrang",
+          "min": 12,
+          "max": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "tidehollow",
+    "name": "Tidehollow Town",
+    "music": "harbor",
+    "rows": [
+      "######################",
+      "#.RRRRR...pp...RRRRR.#",
+      "#.RRRRR...pp...RRRRR.#",
+      "#.=====...pp...=====.#",
+      "#.==D==...pp...==D==.#",
+      "#.........pp.........#",
+      "#.........pp.........#",
+      "#..ffff...pp...ffff..p",
+      "#.........pp.........p",
+      "#..~~~~...pp...~~~~..p",
+      "#..~~~~...pp...~~~~s.#",
+      "#...B.....pp.........#",
+      "#.RRRRR...pp...RRRRR.#",
+      "#.RRRRR...pp...RRRRR.#",
+      "#.=====...pp...=====.#",
+      "#.==D==...pp...==D==.#",
+      "#.........pp.........#",
+      "##########pp##########"
+    ],
+    "warps": [
+      {
+        "x": 10,
+        "y": 17,
+        "to": "route2",
+        "tx": 10,
+        "ty": 1,
+        "dir": "down"
+      },
+      {
+        "x": 11,
+        "y": 17,
+        "to": "route2",
+        "tx": 11,
+        "ty": 1,
+        "dir": "down"
+      },
+      {
+        "x": 4,
+        "y": 4,
+        "to": "gym2",
+        "tx": 5,
+        "ty": 12
+      },
+      {
+        "x": 17,
+        "y": 4,
+        "to": "center3",
+        "tx": 5,
+        "ty": 5
+      },
+      {
+        "x": 4,
+        "y": 15,
+        "to": "shop3",
+        "tx": 5,
+        "ty": 5
+      },
+      {
+        "x": 17,
+        "y": 15,
+        "to": "tutor",
+        "tx": 5,
+        "ty": 5
+      },
+      {
+        "x": 21,
+        "y": 7,
+        "to": "route3",
+        "tx": 1,
+        "ty": 8,
+        "dir": "right",
+        "badge": 2
+      },
+      {
+        "x": 21,
+        "y": 8,
+        "to": "route3",
+        "tx": 1,
+        "ty": 9,
+        "dir": "right",
+        "badge": 2
+      },
+      {
+        "x": 21,
+        "y": 9,
+        "to": "frontier",
+        "tx": 10,
+        "ty": 15,
+        "dir": "down",
+        "flag": "legendary_done"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "sailor_tide",
+        "x": 7,
+        "y": 12,
+        "dir": "down",
+        "look": "sailor",
+        "name": "Sailor",
+        "script": "sailor_tide"
+      },
+      {
+        "id": "woman_tide",
+        "x": 14,
+        "y": 12,
+        "dir": "left",
+        "look": "woman",
+        "name": "Woman",
+        "script": "woman_tide"
+      },
+      {
+        "id": "guard3",
+        "x": 19,
+        "y": 8,
+        "dir": "down",
+        "look": "man",
+        "name": "Guard",
+        "script": "gate_guard2"
+      },
+      {
+        "id": "ferry_sailor",
+        "x": 20,
+        "y": 11,
+        "dir": "up",
+        "look": "sailor",
+        "name": "Ferry Sailor",
+        "script": "ferry_sailor"
+      }
+    ],
+    "triggers": [
+      {
+        "x": 10,
+        "y": 12,
+        "script": "sign_tidehollow"
+      },
+      {
+        "x": 19,
+        "y": 10,
+        "script": "sign_ferry"
+      },
+      {
+        "x": 4,
+        "y": 11,
+        "script": "request_board"
+      }
+    ]
+  },
+  {
+    "id": "center3",
+    "name": "Beast Center",
+    "music": "town",
+    "indoor": true,
+    "rows": [
+      "wwwwwwwwwwww",
+      "w__________w",
+      "w____cc____w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "wwwwwDwwwwww",
+      "wwwwwwwwwwww"
+    ],
+    "warps": [
+      {
+        "x": 5,
+        "y": 6,
+        "to": "tidehollow",
+        "tx": 17,
+        "ty": 5,
+        "dir": "down"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "nurse3",
+        "x": 5,
+        "y": 1,
+        "dir": "down",
+        "look": "nurse",
+        "name": "Nurse",
+        "script": "nurse"
+      }
+    ],
+    "triggers": [
+      {
+        "x": 5,
+        "y": 2,
+        "script": "nurse"
+      }
+    ]
+  },
+  {
+    "id": "shop3",
+    "name": "Beast Mart",
+    "music": "town",
+    "indoor": true,
+    "rows": [
+      "wwwwwwwwwwww",
+      "w__________w",
+      "w____cc____w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "wwwwwDwwwwww",
+      "wwwwwwwwwwww"
+    ],
+    "warps": [
+      {
+        "x": 5,
+        "y": 6,
+        "to": "tidehollow",
+        "tx": 4,
+        "ty": 16,
+        "dir": "down"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "clerk3",
+        "x": 5,
+        "y": 1,
+        "dir": "down",
+        "look": "clerk",
+        "name": "Clerk",
+        "script": "shop"
+      }
+    ],
+    "triggers": [
+      {
+        "x": 5,
+        "y": 2,
+        "script": "shop"
+      }
+    ]
+  },
+  {
+    "id": "tutor",
+    "name": "Move Tutor",
+    "music": "town",
+    "indoor": true,
+    "rows": [
+      "wwwwwwwwww",
+      "w________w",
+      "w__cc____w",
+      "w________w",
+      "w________w",
+      "w________w",
+      "wwwwDwwwww",
+      "wwwwwwwwww"
+    ],
+    "warps": [
+      {
+        "x": 4,
+        "y": 6,
+        "to": "tidehollow",
+        "tx": 17,
+        "ty": 16,
+        "dir": "down"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "orin",
+        "x": 4,
+        "y": 3,
+        "dir": "down",
+        "look": "tutor",
+        "name": "Orin",
+        "script": "move_tutor"
+      }
+    ]
+  },
+  {
+    "id": "gym2",
+    "name": "Tidehollow Gym",
+    "music": "voltage",
+    "indoor": true,
+    "rows": [
+      "wwwwwwwwwwww",
+      "w__________w",
+      "w__b____b__w",
+      "w__________w",
+      "w____b_____w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "wwwwwDwwwwww",
+      "wwwwwwwwwwww"
+    ],
+    "warps": [
+      {
+        "x": 5,
+        "y": 12,
+        "to": "tidehollow",
+        "tx": 4,
+        "ty": 5,
+        "dir": "down"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "joule",
+        "x": 3,
+        "y": 4,
+        "dir": "right",
+        "look": "scout",
+        "name": "Joule",
+        "script": "gym_trainer_joule"
+      },
+      {
+        "id": "amps",
+        "x": 8,
+        "y": 7,
+        "dir": "left",
+        "look": "hiker",
+        "name": "Amps",
+        "script": "gym_trainer_amps"
+      },
+      {
+        "id": "lumen",
+        "x": 6,
+        "y": 9,
+        "dir": "down",
+        "look": "leader",
+        "name": "Lumen",
+        "script": "leader_lumen"
+      }
+    ]
+  },
+  {
+    "id": "route3",
+    "name": "Route 3",
+    "music": "route",
+    "rows": [
+      "######################",
+      "######################",
+      "#..,,,,...pp...,,,,..#",
+      "#..,,,,...pp...,,,,..#",
+      "#.........pp.........#",
+      "#..###....pp....###..#",
+      "#..###....pp....###..#",
+      "#.........pp.........#",
+      "p.........pp..........",
+      "p.........pp..........",
+      "#..,,,,,,,pp,,,,,,,..#",
+      "#..,,,,,,,pp,,,,,,,..#",
+      "#.........pp.........#",
+      "#..~~~~...pp...~~~~..#",
+      "#..~~~~...pp...~~~~..#",
+      "#.........pp.........#",
+      "#..,,,....pp....,,,..#",
+      "#..,,,....pp....,,,..#",
+      "#.........pp.........#",
+      "#..#####..pp..#####..#",
+      "#..#####..pp..#####..#",
+      "#.........pp.........#",
+      "#.........pp.........#",
+      "######################"
+    ],
+    "warps": [
+      {
+        "x": 0,
+        "y": 8,
+        "to": "tidehollow",
+        "tx": 20,
+        "ty": 8,
+        "dir": "left"
+      },
+      {
+        "x": 0,
+        "y": 9,
+        "to": "tidehollow",
+        "tx": 20,
+        "ty": 7,
+        "dir": "left"
+      },
+      {
+        "x": 21,
+        "y": 8,
+        "to": "route4",
+        "tx": 1,
+        "ty": 8,
+        "dir": "right"
+      },
+      {
+        "x": 21,
+        "y": 9,
+        "to": "route4",
+        "tx": 1,
+        "ty": 9,
+        "dir": "right"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "kai_route3",
+        "x": 13,
+        "y": 12,
+        "dir": "left",
+        "look": "rival",
+        "name": "Kai",
+        "script": "rival_route3"
+      },
+      {
+        "id": "scout_route3",
+        "x": 7,
+        "y": 18,
+        "dir": "right",
+        "look": "scout",
+        "name": "Scout",
+        "script": "scout_route3"
+      },
+      {
+        "id": "keeper_ines",
+        "x": 13,
+        "y": 22,
+        "dir": "left",
+        "look": "woman",
+        "name": "Ines",
+        "script": "shard_keeper_3"
+      }
+    ],
+    "triggers": [
+      {
+        "x": 10,
+        "y": 3,
+        "script": "sign_crimson"
+      }
+    ],
+    "encounters": {
+      "rate": 0.15,
+      "table": [
+        {
+          "species": "sparkmouse",
+          "min": 18,
+          "max": 21
+        },
+        {
+          "species": "zaplet",
+          "min": 18,
+          "max": 21
+        },
+        {
+          "species": "gnawrang",
+          "min": 19,
+          "max": 22
+        },
+        {
+          "species": "galecrest",
+          "min": 19,
+          "max": 22
+        },
+        {
+          "species": "thornweaver",
+          "min": 19,
+          "max": 22
+        },
+        {
+          "species": "miasmaw",
+          "min": 19,
+          "max": 22
+        },
+        {
+          "species": "riverfang",
+          "min": 20,
+          "max": 23
+        },
+        {
+          "species": "voltlynx",
+          "min": 21,
+          "max": 23
+        },
+        {
+          "species": "plumedart",
+          "min": 19,
+          "max": 22
+        }
+      ]
+    }
+  },
+  {
+    "id": "route4",
+    "name": "Crimson Trail",
+    "music": "summit",
+    "rows": [
+      "##########pp##########",
+      "##########pp##########",
+      "#..^^^^...pp...^^^^..#",
+      "#..^^^^...pp...^^^^..#",
+      "#..,,,,...pp...,,,,..#",
+      "#..,,,,...pp...,,,,..#",
+      "#..x......pp......x..#",
+      "#..x......pp......x..#",
+      "p..x......pp......x..#",
+      "p..x......pp......x..#",
+      "#..,,,,,,,pp,,,,,,,..#",
+      "#..,,,,,,,pp,,,,,,,..#",
+      "#..x......pp......x..#",
+      "#..^^^^...pp...^^^^..#",
+      "#..^^^^...pp...^^^^..#",
+      "#..X......pp......X..#",
+      "#..X......pp......X..#",
+      "#..,,,,...pp...,,,,..#",
+      "#..,,,,...pp...,,,,..#",
+      "#..x......pp......x..#",
+      "#..^^^^...pp...^^^^..#",
+      "#..^^^^...pp...^^^^..#",
+      "#.........pp.........#",
+      "#..,,,,...pp...,,,,..#",
+      "#..,,,,...pp...,,,,..#",
+      "#..x......pp......x..#",
+      "#..^^^^...pp...^^^^..#",
+      "#..^^^^...pp...^^^^..#",
+      "#.........pp.........#",
+      "##########pp##########"
+    ],
+    "warps": [
+      {
+        "x": 0,
+        "y": 8,
+        "to": "route3",
+        "tx": 20,
+        "ty": 8,
+        "dir": "left"
+      },
+      {
+        "x": 0,
+        "y": 9,
+        "to": "route3",
+        "tx": 20,
+        "ty": 9,
+        "dir": "left"
+      },
+      {
+        "x": 10,
+        "y": 0,
+        "to": "summit",
+        "tx": 10,
+        "ty": 18,
+        "dir": "up"
+      },
+      {
+        "x": 11,
+        "y": 0,
+        "to": "summit",
+        "tx": 11,
+        "ty": 18,
+        "dir": "up"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "ridge",
+        "x": 7,
+        "y": 12,
+        "dir": "right",
+        "look": "scout",
+        "name": "Ridge",
+        "script": "scout_ridge"
+      },
+      {
+        "id": "obsidian",
+        "x": 14,
+        "y": 20,
+        "dir": "left",
+        "look": "hiker",
+        "name": "Obsidian",
+        "script": "hiker_obsidian"
+      }
+    ],
+    "triggers": [
+      {
+        "x": 9,
+        "y": 12,
+        "script": "sign_route4"
+      }
+    ],
+    "encounters": {
+      "rate": 0.15,
+      "table": [
+        {
+          "species": "cinderkit",
+          "min": 22,
+          "max": 25
+        },
+        {
+          "species": "cragjaw",
+          "min": 22,
+          "max": 25
+        },
+        {
+          "species": "gnawrang",
+          "min": 23,
+          "max": 26
+        },
+        {
+          "species": "galecrest",
+          "min": 23,
+          "max": 26
+        },
+        {
+          "species": "thornweaver",
+          "min": 23,
+          "max": 25
+        },
+        {
+          "species": "miasmaw",
+          "min": 23,
+          "max": 26
+        },
+        {
+          "species": "riverfang",
+          "min": 24,
+          "max": 26
+        },
+        {
+          "species": "voltlynx",
+          "min": 24,
+          "max": 26
+        },
+        {
+          "species": "pyrelion",
+          "min": 26,
+          "max": 26
+        }
+      ]
+    }
+  },
+  {
+    "id": "summit",
+    "name": "Crimson Summit",
+    "music": "summit",
+    "rows": [
+      "######################",
+      "##########D###########",
+      "#########^p^##########",
+      "#########^p^##########",
+      "#########^p^##########",
+      "#^^^^^^^^^p^^^^^^^^^^#",
+      "#...D.....p..........#",
+      "#..^^^^...p...^^^^...#",
+      "#..^^^^...p...^^^^...#",
+      "#.RRRRR...p....RRRRR.#",
+      "#.RRRRR...p....RRRRR.#",
+      "#.=====...p....=====.#",
+      "#.==D==...p....==D==.#",
+      "#..X......p......X...#",
+      "#.RRRRR...p....RRRRR.#",
+      "#.RRRRR...p....RRRRR.#",
+      "#.=====...p....=====.#",
+      "#.==D==...p....==D==.#",
+      "#.........p..........#",
+      "##########p###########"
+    ],
+    "warps": [
+      {
+        "x": 4,
+        "y": 12,
+        "to": "center4",
+        "tx": 5,
+        "ty": 5
+      },
+      {
+        "x": 17,
+        "y": 12,
+        "to": "shop4",
+        "tx": 5,
+        "ty": 5
+      },
+      {
+        "x": 4,
+        "y": 17,
+        "to": "gym3",
+        "tx": 5,
+        "ty": 12
+      },
+      {
+        "x": 17,
+        "y": 17,
+        "to": "lodge",
+        "tx": 5,
+        "ty": 5
+      },
+      {
+        "x": 10,
+        "y": 19,
+        "to": "route4",
+        "tx": 10,
+        "ty": 1,
+        "dir": "down"
+      },
+      {
+        "x": 10,
+        "y": 1,
+        "to": "shrine",
+        "tx": 5,
+        "ty": 7,
+        "dir": "up",
+        "badge": 3
+      },
+      {
+        "x": 4,
+        "y": 6,
+        "to": "spire",
+        "tx": 5,
+        "ty": 7,
+        "dir": "up",
+        "flag": "storm_ready"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "kai_summit",
+        "x": 10,
+        "y": 3,
+        "dir": "down",
+        "look": "rival",
+        "name": "Kai",
+        "script": "rival_summit",
+        "hideFlag": "beat_rival_final"
+      },
+      {
+        "id": "kid_summit",
+        "x": 13,
+        "y": 13,
+        "dir": "left",
+        "look": "kid",
+        "name": "Kid",
+        "script": "kid_summit"
+      }
+    ],
+    "triggers": [
+      {
+        "x": 11,
+        "y": 6,
+        "script": "sign_summit"
+      }
+    ]
+  },
+  {
+    "id": "center4",
+    "name": "Beast Center",
+    "music": "summit",
+    "indoor": true,
+    "rows": [
+      "wwwwwwwwwwww",
+      "w__________w",
+      "w____cc____w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "wwwwwDwwwwww",
+      "wwwwwwwwwwww"
+    ],
+    "warps": [
+      {
+        "x": 5,
+        "y": 6,
+        "to": "summit",
+        "tx": 4,
+        "ty": 13,
+        "dir": "down"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "nurse4",
+        "x": 5,
+        "y": 1,
+        "dir": "down",
+        "look": "nurse",
+        "name": "Nurse",
+        "script": "nurse"
+      }
+    ],
+    "triggers": [
+      {
+        "x": 5,
+        "y": 2,
+        "script": "nurse"
+      }
+    ]
+  },
+  {
+    "id": "shop4",
+    "name": "Beast Mart",
+    "music": "summit",
+    "indoor": true,
+    "rows": [
+      "wwwwwwwwwwww",
+      "w__________w",
+      "w____cc____w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "wwwwwDwwwwww",
+      "wwwwwwwwwwww"
+    ],
+    "warps": [
+      {
+        "x": 5,
+        "y": 6,
+        "to": "summit",
+        "tx": 17,
+        "ty": 13,
+        "dir": "down"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "clerk4",
+        "x": 5,
+        "y": 1,
+        "dir": "down",
+        "look": "clerk",
+        "name": "Clerk",
+        "script": "shop"
+      }
+    ],
+    "triggers": [
+      {
+        "x": 5,
+        "y": 2,
+        "script": "shop"
+      }
+    ]
+  },
+  {
+    "id": "gym3",
+    "name": "Crimson Gym",
+    "music": "crimson",
+    "indoor": true,
+    "rows": [
+      "wwwwwwwwwwww",
+      "w__________w",
+      "w__b____b__w",
+      "w__________w",
+      "w__________w",
+      "w____b_____w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "wwwwwDwwwwww",
+      "wwwwwwwwwwww"
+    ],
+    "warps": [
+      {
+        "x": 5,
+        "y": 12,
+        "to": "summit",
+        "tx": 4,
+        "ty": 18,
+        "dir": "down"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "sera",
+        "x": 3,
+        "y": 4,
+        "dir": "right",
+        "look": "scout",
+        "name": "Sera",
+        "script": "gym_trainer_sera"
+      },
+      {
+        "id": "vesta",
+        "x": 6,
+        "y": 9,
+        "dir": "down",
+        "look": "leader",
+        "name": "Vesta",
+        "script": "leader_vesta"
+      }
+    ]
+  },
+  {
+    "id": "lodge",
+    "name": "Summit Lodge",
+    "music": "summit",
+    "indoor": true,
+    "rows": [
+      "wwwwwwwwwwww",
+      "w__________w",
+      "w_cc____cc_w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "wwwwwDwwwwww",
+      "wwwwwwwwwwww"
+    ],
+    "warps": [
+      {
+        "x": 5,
+        "y": 6,
+        "to": "summit",
+        "tx": 17,
+        "ty": 18,
+        "dir": "down"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "elder_summit",
+        "x": 6,
+        "y": 3,
+        "dir": "down",
+        "look": "prof",
+        "name": "Elder",
+        "script": "elder_summit"
+      },
+      {
+        "id": "warden_elowen",
+        "x": 4,
+        "y": 3,
+        "dir": "down",
+        "look": "prof",
+        "name": "Warden Elowen",
+        "script": "warden_elowen"
+      }
+    ]
+  },
+  {
+    "id": "shrine",
+    "name": "Crimson Shrine",
+    "music": "shrine",
+    "indoor": true,
+    "rows": [
+      "wwwwwwwwwwww",
+      "w__________w",
+      "w____AA____w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "wwwwwDwwwwww",
+      "wwwwwwwwwwww"
+    ],
+    "warps": [
+      {
+        "x": 5,
+        "y": 8,
+        "to": "summit",
+        "tx": 10,
+        "ty": 2,
+        "dir": "down"
+      }
+    ],
+    "beasts": [
+      {
+        "id": "pyravane",
+        "x": 5,
+        "y": 3,
+        "species": "pyravane",
+        "script": "legendary",
+        "hideFlag": "legendary_done"
+      }
+    ]
+  },
+  {
+    "id": "frontier",
+    "name": "Battle Frontier",
+    "music": "harbor",
+    "rows": [
+      "######################",
+      "#..^^..........^^....#",
+      "#..^^..........^^....#",
+      "#....RRRRRRRRRRRR....#",
+      "#....RRRRRRRRRRRR....#",
+      "#....============....#",
+      "#....=====DD=====....#",
+      "#....................#",
+      "#...f...spppp....f...#",
+      "#.......pppp.........#",
+      "#...##..pppp..##.....#",
+      "#...##..pppp..##.....#",
+      "#.......pppp.........#",
+      "#.......pppp.........#",
+      "#..~~~~..pppp..~~~~..#",
+      "#..~~~~..pppp..~~~~..#",
+      "#........pppp........#",
+      "######################"
+    ],
+    "warps": [
+      {
+        "x": 10,
+        "y": 6,
+        "to": "tower",
+        "tx": 4,
+        "ty": 6
+      },
+      {
+        "x": 11,
+        "y": 6,
+        "to": "tower",
+        "tx": 5,
+        "ty": 6
+      },
+      {
+        "x": 10,
+        "y": 16,
+        "to": "tidehollow",
+        "tx": 20,
+        "ty": 9,
+        "dir": "left"
+      },
+      {
+        "x": 11,
+        "y": 16,
+        "to": "tidehollow",
+        "tx": 20,
+        "ty": 9,
+        "dir": "left"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "frontier_guide",
+        "x": 13,
+        "y": 13,
+        "dir": "left",
+        "look": "scout",
+        "name": "Frontier Guide",
+        "script": "frontier_guide"
+      },
+      {
+        "id": "frontier_sailor",
+        "x": 13,
+        "y": 16,
+        "dir": "left",
+        "look": "sailor",
+        "name": "Sailor",
+        "script": "ferry_sailor"
+      }
+    ],
+    "triggers": [
+      {
+        "x": 8,
+        "y": 8,
+        "script": "sign_frontier"
+      }
+    ]
+  },
+  {
+    "id": "tower",
+    "name": "Battle Tower",
+    "music": "gym",
+    "indoor": true,
+    "rows": [
+      "wwwwwwwwwwww",
+      "w__________w",
+      "w_cc____cc_w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "wwwwDDwwwwww",
+      "wwwwwwwwwwww"
+    ],
+    "warps": [
+      {
+        "x": 4,
+        "y": 6,
+        "to": "frontier",
+        "tx": 10,
+        "ty": 7,
+        "dir": "down"
+      },
+      {
+        "x": 5,
+        "y": 6,
+        "to": "frontier",
+        "tx": 11,
+        "ty": 7,
+        "dir": "down"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "frontier_reception",
+        "x": 2,
+        "y": 1,
+        "dir": "down",
+        "look": "clerk",
+        "name": "Receptionist",
+        "script": "frontier_reception"
+      },
+      {
+        "id": "frontier_clerk",
+        "x": 8,
+        "y": 1,
+        "dir": "down",
+        "look": "clerk",
+        "name": "BP Clerk",
+        "script": "frontier_shop"
+      },
+      {
+        "id": "frontier_guide_in",
+        "x": 5,
+        "y": 4,
+        "dir": "down",
+        "look": "scout",
+        "name": "Guide",
+        "script": "frontier_guide"
+      }
+    ],
+    "triggers": [
+      {
+        "x": 2,
+        "y": 2,
+        "script": "frontier_reception"
+      },
+      {
+        "x": 8,
+        "y": 2,
+        "script": "frontier_shop"
+      }
+    ]
+  },
+  {
+    "id": "spire",
+    "name": "Storm Spire",
+    "music": "shrine",
+    "indoor": true,
+    "rows": [
+      "wwwwwwwwwwww",
+      "w__________w",
+      "w____AA____w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "w__________w",
+      "wwwwwDwwwwww",
+      "wwwwwwwwwwww"
+    ],
+    "warps": [
+      {
+        "x": 5,
+        "y": 8,
+        "to": "summit",
+        "tx": 5,
+        "ty": 6,
+        "dir": "left"
+      }
+    ],
+    "beasts": [
+      {
+        "id": "aurelion",
+        "x": 5,
+        "y": 3,
+        "species": "aurelion",
+        "script": "legendary_storm",
+        "hideFlag": "storm_done"
+      }
+    ]
+  }
+]

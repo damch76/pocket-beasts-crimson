@@ -1,0 +1,50 @@
+{
+  "version": 3,
+  "player": {
+    "name": "Rin",
+    "map": "summit",
+    "x": 10,
+    "y": 6,
+    "dir": "down",
+    "money": 3200,
+    "badges": 3,
+    "party": [
+      {
+        "species": "pyravane",
+        "level": 32,
+        "xp": 32768,
+        "hp": 110,
+        "maxHp": 110,
+        "atk": 80,
+        "def": 75,
+        "spAtk": 105,
+        "spDef": 85,
+        "spd": 95,
+        "moves": [
+          { "id": "crimson_gale", "pp": 5, "maxPp": 5 },
+          { "id": "flamethrower", "pp": 15, "maxPp": 15 }
+        ],
+        "status": null,
+        "statusTurns": 0,
+        "heldItem": "charcoal"
+      }
+    ],
+    "box": [],
+    "bag": { "potion": 3, "crimsonball": 5 },
+    "heldItems": { "charcoal": 1, "leftovers": 2 },
+    "seen": ["pyravane", "emberling"],
+    "caught": ["pyravane"],
+    "flags": {
+      "started": true,
+      "got_starter": true,
+      "badge1": true,
+      "badge2": true,
+      "badge3": true,
+      "beat_rival_final": true,
+      "legendary_done": true,
+      "ending_seen": true
+    },
+    "starter": "emberling",
+    "playtime": 512.5
+  }
+}
